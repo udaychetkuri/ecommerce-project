@@ -1,0 +1,128 @@
+*{
+    margin:0 ;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body{
+    /* background-color:rgb(164, 225, 225); */
+    background-color: rgb(11, 125, 207);
+}
+
+a{
+    text-decoration: none;
+    color: whitesmoke;
+}
+nav{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    
+    background-color: black;
+    color: white;
+    font-size: 25px;
+    height: 100px;
+    width: 100%;
+
+}
+
+.img1{
+    height: 60px;
+    width: 100px;
+}
+
+#container2 input{
+    height:30px ;
+    width: 250px;
+
+}
+
+#container2{
+    position: relative;
+    display: flex;
+}
+
+.c2{
+    position: absolute;
+    color: black;
+    top: 6px;
+    left: 8px;
+}
+
+#searchProduct{
+     background-position: left center;
+    padding-left: 30px;
+}
+
+
+main{
+    height: 450px;
+    width: 300px;
+    /* background-color: rgb(188, 140, 140); */
+    background-color: rgba(255, 255, 255, 0.658);
+  text-align: center;
+  
+}
+img{
+    height: 250px;
+    width: 300px;
+}
+
+#productContainer{
+display: flex;
+flex-wrap: wrap;
+justify-content: space-evenly;
+gap: 10px;
+
+margin-top: 30px;
+
+}
+
+#side{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10px;
+}
+
+
+
+#side>.rating{
+    height: 30px;
+    width: 150px;
+    background-color: rgb(46, 211, 46);
+    border-radius: 10px;
+    
+}
+
+
+#side1{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 5px;
+}
+
+button{
+    width: 100px;
+    border-radius: 30px;
+    /* background-color: white; */
+    /* color: black; */
+    height: 30px;
+}
+
+.stock{
+    color: rgb(207, 2, 2);
+}
+
+
+#title{
+    font-size: 20px
+}
+
+
+.des{
+    color: blue;
+}
+
+
+

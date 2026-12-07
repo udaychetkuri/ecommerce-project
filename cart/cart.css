@@ -1,0 +1,44 @@
+*{
+    margin:0 ;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#mainCart{
+    height: 100%;
+    width: 800px;
+    background-color:aqua;
+    display: flex;
+    margin: auto;
+    margin-top: 50px;
+    padding: 40px;
+    /* padding-top: 50px; */
+
+    
+}
+
+#img1>img{
+    height: 250px;
+    width: 300px;
+}
+
+#remove1{
+   /* padding: 150px; */
+    background-color: red;
+    color: white;
+    margin-top: 100px;
+    margin-left: 90px;
+    height: 30px;
+    width: 80px;
+    font-size: 16px;
+    /* margin-right: 30px; */
+}
+
+
+#middle{
+    line-height: 26px
+}
+.totalAmount{
+    margin: 100px auto;
+    margin-left: 900px;
+}
